@@ -16,5 +16,8 @@
 cloudflare-worker/.wrangler/
 cloudflare-worker/.dev.vars
 cloudflare-worker/node_modules/
+pwa/node_modules/
+pwa/dist/
+pwa/.env
 app/google-services.json
 app/src/*/google-services.json
